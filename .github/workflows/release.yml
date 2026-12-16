@@ -13,6 +13,6 @@ jobs:
       pull-requests: write
     uses: tonyputi/.github/.github/workflows/generate-semantic-release.yml@main
     with:
-      github_app_id: ${{ vars.GH_APP_ID }}
+      github_app_client_id: ${{ vars.GH_APP_CLIENT_ID }}
     secrets:
       github_app_private_key: ${{ secrets.GH_APP_PRIVATE_KEY }}
